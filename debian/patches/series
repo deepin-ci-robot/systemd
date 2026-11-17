@@ -478,3 +478,4 @@ feat-timesync-resolve-ntp-hostnames-via-resolved-varlink.patch
 fix-homed-fixate-authenticate-unfixated-home.patch
 refactor-journal-authenticate-merge-maybe-append-tag.patch
 fix-timesyncd-resolve-ntp-hostnames-via-resolved-varlink.patch
+fix-journal-remote-close-raw-connection-enobufs-e2big.patch
