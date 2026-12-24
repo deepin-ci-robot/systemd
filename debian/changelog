@@ -1,3 +1,9 @@
+systemd (255.2-4deepin101) unstable; urgency=medium
+
+  * Refuse control characters and invalid UTF-8 in unit descriptions, IO device paths and BPF/IP filter paths, escaping descriptions derived from mount and swap paths.
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 24 Dec 2026 20:09:22 +0800
+
 systemd (255.2-4deepin100) unstable; urgency=medium
 
   * Fix false Google VM detection on physical Chromebooks by matching the
