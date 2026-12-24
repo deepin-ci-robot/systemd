@@ -1,3 +1,9 @@
+systemd (255.2-4deepin101) unstable; urgency=medium
+
+  * Fix systemd-homed fscrypt password changes losing existing key slots on failure by writing new key slots above the highest existing index and only removing the old slots after the new record has been written, plus reject empty legacy key slot fields (upstream PR #44872).
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 24 Dec 2026 20:34:26 +0800
+
 systemd (255.2-4deepin100) unstable; urgency=medium
 
   * Fix false Google VM detection on physical Chromebooks by matching the
