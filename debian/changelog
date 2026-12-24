@@ -1,3 +1,9 @@
+systemd (255.2-4deepin101) unstable; urgency=medium
+
+  * Backport timesyncd Varlink DNS resolution: resolve NTP hostnames through systemd-resolved's Varlink interface, passing SD_RESOLVED_NO_VALIDATE until the clock is synchronized, and fall back to getaddrinfo() when resolved is unavailable. This breaks the DNSSEC/clock chicken-and-egg cycle on systems without NSS (e.g. musl) and drops the now obsolete SYSTEMD_NSS_RESOLVE_VALIDATE=0 from the unit.
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 24 Dec 2026 20:46:37 +0800
+
 systemd (255.2-4deepin100) unstable; urgency=medium
 
   * Fix false Google VM detection on physical Chromebooks by matching the
