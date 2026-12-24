@@ -1,3 +1,9 @@
+systemd (255.2-4deepin101) unstable; urgency=medium
+
+  * Backport upstream PR #44506: hold back JobRemoved signals until the API bus is set up again after a daemon-reexec, so clients waiting for a job over the bus (e.g. systemctl start) no longer hang forever. Also queue unit change signals while bus clients are still waiting to be tracked again.
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 24 Dec 2026 20:27:52 +0800
+
 systemd (255.2-4deepin100) unstable; urgency=medium
 
   * Fix false Google VM detection on physical Chromebooks by matching the
