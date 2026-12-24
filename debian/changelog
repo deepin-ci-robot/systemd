@@ -1,3 +1,14 @@
+systemd (255.2-4deepin101) unstable; urgency=medium
+
+  * Fix the legacy kbd-model-map to map the 'us' console keymap to the 'pc105'
+    X11 model instead of 'pc105+inet', matching all other layouts and the
+    desktop environments' default. This prevents 'us-acentos' from being
+    wrongly selected for multi-layout XKB configurations (e.g. "us,fr"), which
+    turned ` ~ ' " ^ into dead keys and could break LUKS passphrase entry at
+    boot.
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 24 Dec 2026 20:20:37 +0800
+
 systemd (255.2-4deepin100) unstable; urgency=medium
 
   * Fix false Google VM detection on physical Chromebooks by matching the
