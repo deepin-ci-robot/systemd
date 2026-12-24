@@ -1,3 +1,9 @@
+systemd (255.2-4deepin101) unstable; urgency=medium
+
+  * Harden systemd-nspawn's PivotRoot= handling by resolving the new and old root paths within the container tree with chase(), so symlinks in the image can no longer redirect the pivot outside of it. Requires both paths to be directories and refuses when the old root resolves to the new root.
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 24 Dec 2026 20:26:00 +0800
+
 systemd (255.2-4deepin100) unstable; urgency=medium
 
   * Fix false Google VM detection on physical Chromebooks by matching the
