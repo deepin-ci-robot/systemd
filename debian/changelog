@@ -1,3 +1,9 @@
+systemd (255.2-4deepin101) unstable; urgency=medium
+
+  * Fix resolved DNSSEC positive wildcard proof error handling: propagate negative errno returns from dnssec_test_positive_wildcard(), log why the NSEC/NSEC3 nonexistence proof failed, and skip NSEC/NSEC3 records without a known signer in dnssec_nsec_test_enclosed() and dns_answer_contains_zone_nsec3() so unsigned records no longer hide a valid proof.
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 24 Dec 2026 20:20:26 +0800
+
 systemd (255.2-4deepin100) unstable; urgency=medium
 
   * Fix false Google VM detection on physical Chromebooks by matching the
